@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [11.3.1] - 2026-12-08
+
+### Added
+
+- Added a hammer icon to the WoW AddOns list on all supported clients.
+
+### Changed
+
+- Updated the Retail interface to 120107 for WoW 12.1.7.
+
 ## [11.3.0] - 2026-11-23
 
 ### Added

@@ -1,5 +1,6 @@
 ## Interface: 16001
 ## Title: Titan Panel [|cff336699Professions|r] Multi! |cff00aa00@project-version@ Forever|r
+## IconTexture: Interface\Icons\INV_Hammer_20
 ## Notes: Track all professions! Right-click on Titan Panel, go to "Profession" tab and enjoy.
 ## Notes-ptBR: Rastreie todas profissões! Clique com o botão direito no Painel Titan, vá na aba "Profissão" e aproveite.
 ## Notes-koKR: 타이탄 패널의 전문기술을 표시합니다. 전문기술 탭에서 확인하세요.
